@@ -1,65 +1,53 @@
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,50:102B46,100:087EA4&height=250&section=header&text=Sythv&fontSize=90&fontColor=FFFFFF&fontAlignY=40&desc=DEVELOPER%20%2F%2F%20PROGRAMMER%20%2F%2F%20CREATOR&descSize=15&descAlignY=62&animation=fadeIn" width="100%" alt="Sythv header" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1200&color=36BCF7&center=true&vCenter=true&width=550&lines=PaperMC+Plugin+Developer;Python+Developer;Always+Learning+New+Things" alt="Developer roles" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;height=230&amp;color=0:0B1220,45:0F3E67,100:0EA5E9&amp;text=SYTHV&amp;fontSize=82&amp;fontColor=F0F6FC&amp;fontAlignY=34&amp;desc=MINECRAFT%20PLUGINS%20%C2%B7%20SOFTWARE%20%C2%B7%20WEB&amp;descSize=16&amp;descAlignY=57&amp;section=header" width="100%" alt="Sythv — Minecraft plugins, software and web development" />
+
   <br>
-  <a href="https://github.com/Sythv"><img src="https://img.shields.io/badge/GITHUB-101827?style=for-the-badge&logo=github&logoColor=36BCF7" alt="GitHub" /></a><a href="https://discord.gg/codewake"><img src="https://img.shields.io/badge/DISCORD-101827?style=for-the-badge&logo=discord&logoColor=7289DA" alt="Discord" /></a><a href="https://port.codewake.lol"><img src="https://img.shields.io/badge/PORTFOLIO-101827?style=for-the-badge&logo=googlechrome&logoColor=36BCF7" alt="Portfolio" /></a>
-  <br>
-  <img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-087EA4?style=flat-square" alt="Always learning" />
+
+  <a href="https://port.codewake.lol"><img src="https://img.shields.io/badge/PORTFOLIO-0284C7?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=FFFFFF" alt="Visit my portfolio" /></a>
+  &nbsp;
+  <a href="https://discord.gg/codewake"><img src="https://img.shields.io/badge/DISCORD-101C30?style=for-the-badge&amp;logo=discord&amp;logoColor=38BDF8" alt="Join my Discord" /></a>
+  &nbsp;
+  <a href="https://github.com/Sythv"><img src="https://img.shields.io/badge/GITHUB-101C30?style=for-the-badge&amp;logo=github&amp;logoColor=38BDF8" alt="View my GitHub" /></a>
 </div>
 
-## <img src="https://img.shields.io/badge/01-ABOUT%20ME-087EA4?style=flat-square" alt="01 About me" />
-<ul>
-  <li>I'm a developer passionate about programming, software development, and creating custom solutions.</li>
-  <li>I enjoy exploring different technologies, building applications, and developing custom Minecraft plugins.</li>
-  <li>My goal is to continue improving my programming skills and turn ideas into functional projects.</li>
-</ul>
+<br>
 
-## <img src="https://img.shields.io/badge/02-TECH%20STACK-087EA4?style=flat-square" alt="02 Tech stack" />
- 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,cpp,html,css,mysql&theme=dark" alt="Java, Python, C++, HTML, CSS and MySQL" />
-  <br>
-  <img src="https://img.shields.io/badge/JAVA-102B46?style=for-the-badge&logo=openjdk&logoColor=FFFFFF" alt="Java" /><img src="https://img.shields.io/badge/PYTHON-102B46?style=for-the-badge&logo=python&logoColor=36BCF7" alt="Python" /><img src="https://img.shields.io/badge/C%2B%2B-102B46?style=for-the-badge&logo=cplusplus&logoColor=36BCF7" alt="C++" /><img src="https://img.shields.io/badge/HTML-102B46?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML" /><img src="https://img.shields.io/badge/CSS-102B46?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS" /><img src="https://img.shields.io/badge/MYSQL-102B46?style=for-the-badge&logo=mysql&logoColor=36BCF7" alt="MySQL" />
-</div>
-
-## <img src="https://img.shields.io/badge/03-DEVELOPMENT-087EA4?style=flat-square" alt="03 Development" />
-
-<table>
+<table width="100%">
   <tr>
-    <td width="50%">
-      <h3>☕ Java Development</h3>
-      <p>Custom plugin development for PaperMC servers.</p>
-      <img src="https://img.shields.io/badge/PAPERMC-PLUGIN%20DEVELOPMENT-087EA4?style=flat-square" alt="PaperMC plugin development" />
+    <td width="54%" valign="top">
+      <h3>Hey, I'm Sythv.</h3>
+      <p>I build custom Minecraft plugins for <strong>PaperMC</strong> using <strong>Java</strong>.</p>
+      <p>I also work on websites and small software projects, with an interest in scripting and automation.</p>
+      <p>I'm learning more about <strong>Python</strong> and <strong>C++</strong> as I go.</p>
+      <br>
+      <a href="https://port.codewake.lol"><strong>Take a look at my work ↗</strong></a>
     </td>
-    <td width="50%">
-      <h3>🐍 Python Development</h3>
-      <p>Learning application development, scripting, and automation.</p>
-      <img src="https://img.shields.io/badge/PYTHON-APPLICATIONS-087EA4?style=flat-square" alt="Python applications" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>⚙️ C++ Development</h3>
-      <p>Exploring software development and programming fundamentals.</p>
-      <img src="https://img.shields.io/badge/C%2B%2B-SOFTWARE-087EA4?style=flat-square" alt="C++ software development" />
-    </td>
-    <td width="50%">
-      <h3>🌐 Web Development</h3>
-      <p>Building websites and improving frontend development skills.</p>
-      <img src="https://img.shields.io/badge/HTML%20%2F%20CSS-WEB%20DEVELOPMENT-087EA4?style=flat-square" alt="Web development" />
+    <td width="46%" valign="top">
+      <h3>What I'm working on</h3>
+      <p><strong>Minecraft</strong><br>Custom plugins and features for PaperMC servers.</p>
+      <p><strong>Web development</strong><br>Websites built with HTML and CSS.</p>
+      <p><strong>Python &amp; C++</strong><br>Scripting, applications, and programming fundamentals.</p>
     </td>
   </tr>
 </table>
 
-## <img src="https://img.shields.io/badge/04-GITHUB%20ACTIVITY-087EA4?style=flat-square" alt="04 GitHub activity" />
+<br>
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sythv&theme=github_dark" width="100%" alt="GitHub profile details" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sythv&theme=github_dark" width="49%" alt="GitHub statistics" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sythv&theme=github_dark" width="49%" alt="Most used languages" />
-  <br>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:087EA4,100:101827&height=3" width="100%" alt="" />
-  <i>Building. Learning. Improving.</i>
-  <br>
-  <sub>Thanks for visiting my GitHub profile! ⭐</sub>
-</div>
+<h3 align="center">Languages &amp; tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,html,css,mysql&amp;theme=dark" width="320" alt="Java, Python, C++, HTML, CSS and MySQL" />
+</p>
+
+<br>
+
+<h3 align="center">GitHub activity</h3>
+
+<p align="center">
+  <a href="https://github.com/Sythv">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sythv&amp;theme=tokyonight" width="100%" alt="Sythv's GitHub activity summary" />
+  </a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B1220,50:0EA5E9,100:0B1220&amp;height=3" width="100%" alt="" />
